@@ -1,9 +1,0 @@
-{
-  "updateEnabled": true,
-  "version": "2.0",
-  "title": "New Update Available",
-  "message": "Please join our Telegram group to download the latest update and continue using the app.",
-  "telegramChannelUrl": "https://t.me/Metashoppro77",
-  "forceJoinTelegram": true,
-  "updatedAt": "2026-11-29T23:18:21Z"
-}
